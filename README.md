@@ -1,17 +1,17 @@
-<!-- Top Banner -->
+<!-- Header Banner -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:3B82F6,100:8B5CF6&height=180&section=header&text=xiajiajun516&fontSize=56&fontColor=FFFFFF&desc=Open%20Source%20Developer&descSize=20&descColor=C9D1D9&animation=fadeIn&fontAlignY=38&descAlignY=60"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:3B82F6,100:8B5CF6&height=165&section=header&text=xiajiajun516&fontSize=52&fontColor=FFFFFF&desc=Open%20Source%20Developer&descSize=19&descColor=C9D1D9&animation=fadeIn&fontAlignY=38&descAlignY=62"
     alt="xiajiajun516 — Open Source Developer"
     width="100%"
   />
 </div>
 
-<!-- Typing Animation -->
+<!-- Animated Typing Introduction -->
 <div align="center">
   <a href="https://github.com/xiajiajun516">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+tools+for+AI+developers.;Exploring+open-source+software.;Learning%2C+building%2C+and+improving.;Turning+ideas+into+working+software."
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+tools+for+AI+developers.;Exploring+open-source+software.;Learning%2C+building%2C+and+improving.;Turning+ideas+into+working+software."
       alt="Building tools for AI developers."
     />
   </a>
@@ -24,12 +24,12 @@
 I enjoy building practical tools, exploring AI development ecosystems, and solving real-world problems through open-source software.
 
 - **Focus:** Open Source Development · AI Developer Tools · Developer Productivity
-- **Interests:** Software Architecture · Automation · Reliability & Safe Defaults
-- **Approach:** Build real projects, iterate openly, and keep learning along the way
+- **Interests:** Software Architecture · Automation · Safe Defaults & Reliability
+- **Approach:** Building practical software openly, iterating on feedback, and learning through real projects
 
 ---
 
-## Featured Project
+## Featured Project — DSH Config Manager
 
 <table>
   <tr>
@@ -40,53 +40,90 @@ I enjoy building practical tools, exploring AI development ecosystems, and solvi
       <p>
         Backup, restore, export, import, migrate, and sync complete
         <strong>DeepSeek Harness (DSH)</strong> configurations — settings, model providers, plugins,
-        MCP servers, skills, agent presets, and workspaces — designed for safe one-click migration
-        across machines.
+        MCP servers, skills, agent presets, and workspaces — with a focus on safe, reversible
+        environment management across machines.
       </p>
       <p>
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/releases/latest"><img src="https://img.shields.io/github/v/release/xiajiajun516/dsh-config-manager?style=flat-square&color=3B82F6&labelColor=090A1A&label=release" alt="Latest release" /></a>
-        <a href="https://www.npmjs.com/package/dsh-config-manager"><img src="https://img.shields.io/npm/v/dsh-config-manager?style=flat-square&color=A78BFA&labelColor=090A1A&label=npm" alt="npm version" /></a>
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/stargazers"><img src="https://img.shields.io/github/stars/xiajiajun516/dsh-config-manager?style=flat-square&color=8B5CF6&labelColor=090A1A&label=stars" alt="GitHub stars" /></a>
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xiajiajun516/dsh-config-manager?style=flat-square&color=3B82F6&labelColor=090A1A&label=license" alt="License" /></a>
-      </p>
-      <ul>
-        <li><strong>Safe Export &amp; Import:</strong> SHA-256 checksummed ZIP bundles, zero-write dry-run preview, per-item conflict resolution, pre-import snapshots, and automatic rollback.</li>
-        <li><strong>Secret Safety:</strong> Credentials are excluded by default; opt-in <code>scrypt + AES-256-GCM</code> encryption supports secure credential migration.</li>
-        <li><strong>Multi-Channel Sync:</strong> Sync configurations via Git, WebDAV, S3-compatible object storage, or GitHub Gist with conflict workbench and version restore.</li>
-        <li><strong>Cross-Agent Import:</strong> Translates configurations from 30 AI agent sources (and chat history/workspaces for 29 of them) into standard bundle ZIPs.</li>
-        <li><strong>Snapshots, Rewind &amp; Scheduled Backups:</strong> Automated GFS-retained backups, per-turn conversation/workspace rollback points, and a built-in configuration marketplace.</li>
-        <li><strong>Offline Rescue CLI &amp; Agent Tools:</strong> Standalone <code>dsh-config-manager</code> / <code>dcm</code> CLI with zero DSH runtime dependencies, plus 5 integrated DSH model tools.</li>
-      </ul>
-      <p>
-        <strong>Stack:</strong> TypeScript · Node.js · JavaScript · CSS · Shell · DSH / Cordis Plugin API
-      </p>
-      <p>
-        <a href="https://github.com/xiajiajun516/dsh-config-manager"><strong>Repository</strong></a> ·
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/releases">Releases</a> ·
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/issues">Issues</a> ·
-        <a href="https://github.com/xiajiajun516/dsh-config-manager/discussions">Discussions</a> ·
-        <a href="https://www.npmjs.com/package/dsh-config-manager">npm</a>
+        <a href="https://github.com/xiajiajun516/dsh-config-manager/releases/latest"><img src="https://img.shields.io/github/v/release/xiajiajun516/dsh-config-manager?style=flat-square&color=3B82F6&labelColor=090A1A&label=release" alt="DSH Config Manager latest release" /></a>
+        <a href="https://www.npmjs.com/package/dsh-config-manager"><img src="https://img.shields.io/npm/v/dsh-config-manager?style=flat-square&color=A78BFA&labelColor=090A1A&label=npm" alt="DSH Config Manager npm version" /></a>
+        <a href="https://github.com/xiajiajun516/dsh-config-manager/stargazers"><img src="https://img.shields.io/github/stars/xiajiajun516/dsh-config-manager?style=flat-square&color=8B5CF6&labelColor=090A1A&label=stars" alt="DSH Config Manager GitHub stars" /></a>
+        <a href="https://github.com/xiajiajun516/dsh-config-manager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xiajiajun516/dsh-config-manager?style=flat-square&color=3B82F6&labelColor=090A1A&label=license" alt="DSH Config Manager license" /></a>
       </p>
     </td>
   </tr>
 </table>
 
-<sub>Related open-source spec: <a href="https://github.com/xiajiajun516/dsh-data-dirs">dsh-data-dirs</a> — specification, JSON Schemas, and conformance test suite for the <code>dsh.dataDirs</code> plugin data directory protocol.</sub>
+| Area | Implemented Capabilities |
+| :--- | :--- |
+| **Backup & Restore** | SHA-256 checksummed ZIP backups, pre-import safety snapshots, automatic rollback on failure, and GFS-retained scheduled backups |
+| **Export, Import & Migration** | Zero-write dry-run preview, per-item conflict resolution, cross-OS path prefix mapping, and migration from 30 AI agent sources (chat history/workspaces for 29) |
+| **Remote Synchronization** | Git, WebDAV, S3-compatible object storage, and GitHub Gist sync with unified `objects/` namespace, conflict workbench, and version restore |
+| **Security & Encryption** | Secrets excluded by default; opt-in `scrypt + AES-256-GCM` encryption, plus Zip Slip, path traversal, and zip bomb defenses |
+| **Snapshots, Rewind & Space** | Per-turn conversation/workspace rollback points with file diff preview, profile management, storage usage cleanup, and config marketplace |
+| **CLI & Agent Tools** | Standalone `dsh-config-manager` / `dcm` offline rescue CLI & web console (zero DSH runtime deps), plus 5 integrated DSH model tools |
+
+<p align="center">
+  <strong>Stack:</strong> TypeScript · Node.js · JavaScript · CSS · Shell · DSH / Cordis Plugin API
+  <br />
+  <a href="https://github.com/xiajiajun516/dsh-config-manager"><strong>Repository</strong></a> ·
+  <a href="https://github.com/xiajiajun516/dsh-config-manager/releases">Releases</a> ·
+  <a href="https://github.com/xiajiajun516/dsh-config-manager/issues">Issues</a> ·
+  <a href="https://github.com/xiajiajun516/dsh-config-manager/discussions">Discussions</a> ·
+  <a href="https://www.npmjs.com/package/dsh-config-manager">npm</a>
+</p>
+
+---
+
+## Open Source Contributions
+
+| Project | Role | Summary & Status |
+| :--- | :--- | :--- |
+| <a href="https://github.com/xiajiajun516/dsh-config-manager"><strong>dsh-config-manager</strong></a> | Creator & Maintainer | Flagship DSH backup, migration, and sync plugin with standalone offline rescue CLI and web UI (`v0.20.0`, MIT). |
+| <a href="https://github.com/xiajiajun516/dsh-data-dirs"><strong>dsh-data-dirs</strong></a> | Creator & Spec Author | Independent `dsh.dataDirs` plugin data directory declaration protocol extracted from `dsh-config-manager` (`v1.2.0`, MIT) — normative English/Chinese specs, dual Draft 2020-12 JSON Schemas, zero-dependency offline CLI validator, and 65 language-agnostic conformance vectors. |
+
+<p>
+  <a href="https://github.com/xiajiajun516/dsh-data-dirs/releases/latest"><img src="https://img.shields.io/github/v/release/xiajiajun516/dsh-data-dirs?style=flat-square&color=3B82F6&labelColor=090A1A&label=dsh-data-dirs" alt="dsh-data-dirs latest release" /></a>
+  <a href="https://www.npmjs.com/package/dsh-data-dirs"><img src="https://img.shields.io/npm/v/dsh-data-dirs?style=flat-square&color=A78BFA&labelColor=090A1A&label=npm" alt="dsh-data-dirs npm version" /></a>
+  <a href="https://github.com/xiajiajun516/dsh-data-dirs/actions/workflows/ci.yml"><img src="https://github.com/xiajiajun516/dsh-data-dirs/actions/workflows/ci.yml/badge.svg" alt="dsh-data-dirs CI status" /></a>
+  <a href="https://github.com/xiajiajun516/dsh-data-dirs/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xiajiajun516/dsh-data-dirs?style=flat-square&color=3B82F6&labelColor=090A1A&label=license" alt="dsh-data-dirs license" /></a>
+</p>
+
+- **Standardized Data Discovery:** Lets DSH plugins declare data paths statically in `package.json` (`dsh.dataDirsVersion` wire `1` / `2` / `3`, decoupled from repo SemVer).
+- **Security Invariants:** Declaring a directory never grants write access, triggers silent backup, or authorizes upload; wire `v2` guards 22 reserved `$DSH_HOME` control-plane paths.
+- **Ecosystem Adoption:** Used by `dsh-config-manager` as Reference Consumer #1, with compatible plugins tracked in <a href="https://github.com/xiajiajun516/dsh-data-dirs/blob/main/ecosystem/compatible-plugins.md"><code>ecosystem/compatible-plugins.md</code></a> (<code>dsh-wallpaper-engine</code>, <code>dsh-mnemon</code>, <code>dsh-warp-prism</code>).
 
 ---
 
 ## Tech Stack
 
-<div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=ts,js,nodejs,npm,css,git,github&theme=dark"
-    alt="TypeScript, JavaScript, Node.js, npm, CSS, Git, GitHub"
-  />
-</div>
+<table>
+  <tr>
+    <th align="left">Category</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=ts,js,css&theme=dark" alt="TypeScript, JavaScript, CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Runtime &amp; Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,npm,bash&theme=dark" alt="Node.js, npm, Shell" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Development Workflow</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="Git, GitHub, GitHub Actions" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
   <p>
@@ -102,7 +139,9 @@ I enjoy building practical tools, exploring AI development ecosystems, and solvi
   </a>
 </div>
 
-<br />
+---
+
+## Contribution Activity
 
 <div align="center">
   <a href="https://github.com/xiajiajun516">
@@ -116,11 +155,12 @@ I enjoy building practical tools, exploring AI development ecosystems, and solvi
 
 ---
 
+<!-- Connect / Footer -->
 <div align="center">
   <p>Thanks for visiting! Explore my open-source projects, and feel free to connect and collaborate.</p>
   <p><a href="https://github.com/xiajiajun516"><strong>github.com/xiajiajun516</strong></a></p>
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:3B82F6,100:090A1A&height=100&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:3B82F6,100:090A1A&height=96&section=footer"
     alt="Footer banner"
     width="100%"
   />
